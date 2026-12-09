@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.14.*"
 resolution-markers = [
     "sys_platform == 'win32'",
@@ -1212,7 +1212,7 @@ wheels = [
 
 [[package]]
 name = "latch-asgi"
-version = "1.1.3"
+version = "1.1.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hypercorn", extra = ["uvloop"] },
@@ -1224,9 +1224,9 @@ dependencies = [
     { name = "orjson" },
     { name = "pyjwt", extra = ["crypto"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9f/c6/d347948d22d0b709ec25a672b31f041556c277584d4e913dffee0dac00c0/latch_asgi-1.1.3.tar.gz", hash = "sha256:9c0ebf3c775e1240e9ac00d90b09bf7682a6538e22a6a9ecf21ba40752361ac7", size = 15355, upload-time = "2026-07-16T22:20:00.473Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/00/83/65f7b407af2f705af0a6fad8e7da212224bbac11fa2185bb3b8f72d40d8b/latch_asgi-1.1.6.tar.gz", hash = "sha256:00f2512dfb080bae10bff7f84add71566055dc742bcce2fd220b0ba90aef1ab6", size = 16449, upload-time = "2026-12-09T23:04:45.001Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fb/e3/b0993265f915d35011cca9d3e1e4d22452c61dba54328e69e7b172365aa9/latch_asgi-1.1.3-py3-none-any.whl", hash = "sha256:5453f71ab092ae0af63537261724f41fd574ddddbb3d9433931e7930f6443376", size = 19999, upload-time = "2026-07-16T22:19:59.289Z" },
+    { url = "https://files.pythonhosted.org/packages/eb/27/46b92ec69d0c0dfc4af05f3361e173d1fb9f7a32a088728b5d8bb40dded2/latch_asgi-1.1.6-py3-none-any.whl", hash = "sha256:a8312555e87e312781586538ef9306993d175d098ec50105e23a006e3d848161", size = 20294, upload-time = "2026-12-09T23:04:44.129Z" },
 ]
 
 [[package]]
@@ -1322,7 +1322,7 @@ requires-dist = [
     { name = "duckdb", specifier = ">=1.4.4" },
     { name = "igraph", specifier = ">=1.0.0" },
     { name = "kaleido", specifier = ">=1.1.0" },
-    { name = "latch-asgi", specifier = ">=1.1.3" },
+    { name = "latch-asgi", specifier = ">=1.1.6" },
     { name = "latch-config", specifier = ">=0.1.8" },
     { name = "latch-o11y", specifier = ">=1.2.0" },
     { name = "latch-postgres", specifier = ">=0.2.2a0" },
